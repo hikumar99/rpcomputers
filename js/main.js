@@ -153,56 +153,56 @@
         title: "Make a slow laptop fast (SSD upgrade)",
         desc: "If your computer takes minutes to start or freezes on browser tabs, upgrading to a fast SSD drive makes it feel brand new — with all your files and apps kept intact.",
         service: "SSD speed upgrade",
-        page: "repairs.html#ssd-upgrade"
+        page: "/repairs#ssd-upgrade"
       },
       hardware: {
         kicker: "Recommended · Doorstep repair",
         title: "Laptop or desktop repair at home",
         desc: "Cracked screen, loose hinge, dead battery, charging trouble, or a PC that won't switch on — we inspect it at your place and explain the exact price first.",
         service: "Laptop repair",
-        page: "repairs.html#laptop-repair"
+        page: "/repairs#laptop-repair"
       },
       heat: {
         kicker: "Recommended · Cooling & fan care",
         title: "Laptop deep cleaning & cooling care",
         desc: "Dust buildup inside the vents makes laptops run hot, loud, and shut down suddenly. One thorough cleaning service cools it back down.",
         service: "Laptop deep cleaning",
-        page: "repairs.html#deep-cleaning"
+        page: "/repairs#deep-cleaning"
       },
       data: {
         kicker: "Recommended · Confidential file recovery",
         title: "Recover lost photos & important files",
         desc: "Accidentally deleted family photos, college files, or a pen drive that stopped opening? We check what can be saved and tell you the cost before starting.",
         service: "Data recovery",
-        page: "repairs.html#data-recovery"
+        page: "/repairs#data-recovery"
       },
       wifi: {
         kicker: "Recommended · Better home & shop Wi-Fi",
         title: "Fix weak Wi-Fi & room dead zones",
         desc: "Internet cutting out in bedrooms or upstairs? We fix router placement, add whole-home mesh Wi-Fi, or connect a printer so every phone and laptop prints smoothly.",
         service: "Wi-Fi / networking",
-        page: "networking.html#mesh"
+        page: "/networking#mesh"
       },
       setup: {
         kicker: "Recommended · Ready-to-use home setup",
         title: "New laptop, printer & home setup",
         desc: "Bought a new laptop or printer and want everything transferred cleanly? We move your old files, set up Windows/Office, connect your printer, and keep it simple.",
         service: "Buy / sell a computer",
-        page: "sales-care.html#new"
+        page: "/sales-care#new"
       },
       office: {
         kicker: "Recommended · Predictable office care",
         title: "Small office & shop IT support (AMC)",
         desc: "Scheduled check-ups, same-day troubleshooting, business email, and automatic Tally/file backups on a simple yearly or monthly plan.",
         service: "Business IT / AMC",
-        page: "business-it.html#amc"
+        page: "/business-it#amc"
       },
       rental: {
         kicker: "Recommended · Flexible rentals",
         title: "Laptops & projectors on rent",
         desc: "Need working laptops for a few days, a month, an exam batch, or student coding practice? Delivered configured and collected when you're done.",
         service: "Rental",
-        page: "rentals.html#laptop-rental"
+        page: "/rentals#laptop-rental"
       }
     };
 

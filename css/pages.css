@@ -196,7 +196,7 @@
 
 @media print{
   body{background:#fff;font-size:12px;line-height:1.45}
-  .brochure-bar,.no-print{display:none!important}
+  .brochure-bar,.no-print,.fab-dock{display:none!important}
   .brochure-sheet{margin:0;border:0;box-shadow:none;padding:0;max-width:none;border-radius:0}
   .brochure-box{break-inside:avoid;padding:14px}
   .sla-wrap{box-shadow:none}

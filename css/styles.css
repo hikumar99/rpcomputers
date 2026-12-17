@@ -337,10 +337,14 @@ textarea{resize:vertical;min-height:92px}
 .footer-hours{margin-top:10px;font-size:.85rem;color:var(--jade-300);font-weight:600}
 .footer-bottom{margin-top:38px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.86rem}
 
-/* floating WhatsApp */
-.fab{position:fixed;right:20px;bottom:20px;z-index:90;display:flex;align-items:center;gap:9px;padding:12px 17px 12px 13px;border-radius:999px;background:var(--jade-700);color:#fff;font-family:var(--font);font-weight:700;font-size:.92rem;box-shadow:0 14px 28px -10px rgba(11,130,93,.65);border:1px solid rgba(255,255,255,.18);transition:transform .2s,background .2s}
+/* floating WhatsApp + mobile Call dock */
+.fab-dock{position:fixed;right:20px;bottom:20px;z-index:90;display:flex;align-items:center;gap:10px}
+.fab{display:flex;align-items:center;gap:9px;padding:12px 17px 12px 13px;border-radius:999px;background:var(--jade-700);color:#fff;font-family:var(--font);font-weight:700;font-size:.92rem;box-shadow:0 14px 28px -10px rgba(11,130,93,.65);border:1px solid rgba(255,255,255,.18);transition:transform .2s,background .2s}
 .fab:hover{background:var(--navy-900);transform:translateY(-3px)}
 .fab svg{width:22px;height:22px;color:#fff}
+.fab-txt-m{display:none}
+.fab-call{display:none;background:var(--navy-900);box-shadow:0 14px 28px -10px rgba(20,26,40,.5)}
+.fab-call:hover{background:var(--coral-700)}
 
 /* reveal (only hides before scroll when JS is active) */
 .js .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
@@ -392,7 +396,11 @@ textarea{resize:vertical;min-height:92px}
   .form-card{padding:22px}
   .about-card{padding:18px}
   .areas-card,.matcher{padding:20px}
-  .fab span{display:none}
-  .fab{padding:14px}
+  .fab-dock{right:14px;bottom:14px;gap:8px}
+  .fab{padding:11px 15px 11px 12px;font-size:.86rem}
+  .fab svg{width:19px;height:19px}
+  .fab-call{display:flex}
+  .fab-txt-d{display:none}
+  .fab-txt-m{display:inline}
   .ghost-say{display:none}
 }

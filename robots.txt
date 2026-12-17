@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /billing/
 
 Sitemap: https://rpcomputers.pages.dev/sitemap.xml

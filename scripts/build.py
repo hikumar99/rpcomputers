@@ -47,10 +47,10 @@ TOKEN_KEYS = [
 def render_partial(template: str, page_cfg: dict) -> str:
     out = template
     defaults = {
-        "BRAND_HREF": "index.html",
-        "HOW_HREF": "index.html#how",
-        "ABOUT_HREF": "index.html#about",
-        "CONTACT_HREF": "index.html#contact",
+        "BRAND_HREF": "/",
+        "HOW_HREF": "/#how",
+        "ABOUT_HREF": "/#about",
+        "CONTACT_HREF": "/#contact",
     }
     for k, v in defaults.items():
         out = out.replace("{{" + k + "}}", page_cfg.get(k, v))
