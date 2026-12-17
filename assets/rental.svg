@@ -18,14 +18,14 @@
     <rect x="30" y="52" width="150" height="6" rx="3" fill="#CBD5E1"/>
     <rect x="30" y="66" width="110" height="6" rx="3" fill="#CBD5E1"/>
     <rect x="30" y="100" width="96" height="28" rx="14" fill="#0B825D"/>
-    <text x="78" y="118.5" text-anchor="middle" font-family="'Plus Jakarta Sans','Avenir Next','Segoe UI',sans-serif" font-size="12" font-weight="700" fill="#fff">Ready to use</text>
+    <text x="78" y="118.5" text-anchor="middle" font-family="'Manrope','Avenir Next','Segoe UI',sans-serif" font-size="12" font-weight="700" fill="#fff">Ready to use</text>
     <path d="M-26 160h312l-18 20H-8z" fill="#1E273B"/>
   </g>
 
   <g filter="url(#s)" transform="translate(358 62) rotate(10)">
     <path d="M0 0h114l20 25-20 25H0z" fill="#fff"/>
     <circle cx="112" cy="25" r="5" fill="#F73F61"/>
-    <text x="14" y="23" font-family="'Plus Jakarta Sans','Avenir Next','Segoe UI',sans-serif" font-size="14.5" font-weight="800" fill="#C81E46">FOR RENT</text>
-    <text x="14" y="39" font-family="'Inter','Avenir Next','Segoe UI',sans-serif" font-size="10" font-weight="600" fill="#475569">Day · Week · Month</text>
+    <text x="14" y="23" font-family="'Manrope','Avenir Next','Segoe UI',sans-serif" font-size="14.5" font-weight="800" fill="#C81E46">FOR RENT</text>
+    <text x="14" y="39" font-family="'DM Sans','Avenir Next','Segoe UI',sans-serif" font-size="10" font-weight="600" fill="#475569">Day · Week · Month</text>
   </g>
 </svg>
