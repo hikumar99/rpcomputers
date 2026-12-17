@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" role="img" aria-label="RP Computers Ameerpet promise: plain-English check, file safety, and warranty parts">
+  <defs>
+    <linearGradient id="abg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAFBF5"/>
+      <stop offset="1" stop-color="#FFF0F3"/>
+    </linearGradient>
+    <filter id="ash" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#141A28" flood-opacity=".14"/>
+    </filter>
+  </defs>
+
+  <rect width="560" height="460" rx="22" fill="url(#abg)"/>
+  <circle cx="485" cy="75" r="95" fill="#A6ECD2" fill-opacity=".45"/>
+  <circle cx="65" cy="395" r="85" fill="#FFC2D0" fill-opacity=".4"/>
+
+  <g filter="url(#ash)" transform="translate(36 36)">
+    <rect width="488" height="388" rx="18" fill="#fff" stroke="#E2E8F0"/>
+    <rect width="488" height="76" rx="18" fill="#141A28"/>
+    <rect y="58" width="488" height="18" fill="#141A28"/>
+
+    <circle cx="40" cy="38" r="18" fill="#15B583"/>
+    <path d="M40 28c-4.2 0-7.5 3.3-7.5 7.5 0 5.8 7.5 11.8 7.5 11.8s7.5-6 7.5-11.8c0-4.2-3.3-7.5-7.5-7.5zm0 10.2a2.7 2.7 0 1 1 0-5.4 2.7 2.7 0 0 1 0 5.4z" fill="#fff"/>
+    <text x="72" y="34" font-family="'Plus Jakarta Sans','Avenir Next','Segoe UI',sans-serif" font-size="16" font-weight="700" fill="#fff">RP Computers · Ameerpet</text>
+    <text x="72" y="54" font-family="'Inter','Avenir Next','Segoe UI',sans-serif" font-size="12" font-weight="500" fill="#FF8FA3">B2, KVR Enclave · Serving Homes &amp; Offices Since 2010</text>
+
+    <!-- row 1 -->
+    <rect x="24" y="100" width="440" height="72" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <circle cx="56" cy="136" r="16" fill="#0B825D"/>
+    <path d="m49.5 136 4.5 4.5 9-9.5" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="88" y="131" font-family="'Plus Jakarta Sans','Avenir Next','Segoe UI',sans-serif" font-size="14" font-weight="700" fill="#141A28">1. Plain-English check &amp; upfront price</text>
+    <text x="88" y="151" font-family="'Inter','Avenir Next','Segoe UI',sans-serif" font-size="12" font-weight="500" fill="#475569">We explain the fault simply and agree the cost before starting</text>
+
+    <!-- row 2 -->
+    <rect x="24" y="188" width="440" height="72" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <circle cx="56" cy="224" r="16" fill="#C81E46"/>
+    <path d="m49.5 224 4.5 4.5 9-9.5" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="88" y="219" font-family="'Plus Jakarta Sans','Avenir Next','Segoe UI',sans-serif" font-size="14" font-weight="700" fill="#141A28">2. Keep your photos &amp; files safe</text>
+    <text x="88" y="239" font-family="'Inter','Avenir Next','Segoe UI',sans-serif" font-size="12" font-weight="500" fill="#475569">We back up personal files first whenever a repair puts them at risk</text>
+
+    <!-- row 3 -->
+    <rect x="24" y="276" width="440" height="72" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <circle cx="56" cy="312" r="16" fill="#0B825D"/>
+    <path d="m49.5 312 4.5 4.5 9-9.5" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="88" y="307" font-family="'Plus Jakarta Sans','Avenir Next','Segoe UI',sans-serif" font-size="14" font-weight="700" fill="#141A28">3. Genuine parts &amp; clear GST bill</text>
+    <text x="88" y="327" font-family="'Inter','Avenir Next','Segoe UI',sans-serif" font-size="12" font-weight="500" fill="#475569">Branded spares with warranty and a proper invoice every time</text>
+  </g>
+</svg>
