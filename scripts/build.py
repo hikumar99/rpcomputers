@@ -30,6 +30,14 @@ PAGES = {
     "rentals.html": {"ACTIVE": {"CUR_RENTALS"}},
     "sales-care.html": {"ACTIVE": {"CUR_SALES"}},
     "guides.html": {"ACTIVE": {"CUR_GUIDES"}},
+    "data-recovery.html": {"ACTIVE": {"CUR_REPAIRS"}},
+    "training-rentals.html": {"ACTIVE": {"CUR_RENTALS"}},
+    "hp-laptop-repair.html": {"ACTIVE": {"CUR_REPAIRS"}},
+    "dell-laptop-repair.html": {"ACTIVE": {"CUR_REPAIRS"}},
+    "lenovo-laptop-repair.html": {"ACTIVE": {"CUR_REPAIRS"}},
+    "laptop-repair-ameerpet.html": {"ACTIVE": {"CUR_REPAIRS"}},
+    "laptop-repair-kukatpally.html": {"ACTIVE": {"CUR_REPAIRS"}},
+    "laptop-repair-madhapur-gachibowli.html": {"ACTIVE": {"CUR_REPAIRS"}},
 }
 
 TOKEN_KEYS = [

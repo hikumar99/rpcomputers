@@ -12,6 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Instrument+Serif:ital@1&family=Manrope:wght@600;700;800&display=swap">
+<link rel="preload" as="image" href="/assets/hero.svg" fetchpriority="high">
 <script>document.documentElement.classList.add("js");</script>
 <link rel="stylesheet" href="/css/styles.css?v=20261218">
 <link rel="stylesheet" href="/css/pages.css?v=20261218">
@@ -298,7 +299,7 @@
     <div class="hero-grid">
       <div>
         <span class="chip"><span class="pill">Since 2010</span> Same-day visits across Hyderabad</span>
-        <h1>Reliable laptop &amp; PC care, <span class="grad">right at your door.</span></h1>
+        <h1>Doorstep laptop &amp; PC repair <span class="grad">across Hyderabad.</span></h1>
         <p class="comfort-line">Calm, patient help — whether it's a family laptop or an entire office.</p>
         <p class="lead">Slow laptop, broken screen, dropping Wi-Fi, or setting up a new printer? Tell us in plain words — an experienced technician comes to your home or office and explains everything clearly.</p>
         <div class="hero-ctas">
@@ -314,7 +315,7 @@
         </div>
       </div>
       <div class="hero-art">
-        <img src="/assets/hero.svg" alt="Laptop check showing Speed Checked, Battery Checked, and Your Files Safe alongside upfront quote and warranty badges" width="600" height="520">
+        <img src="/assets/hero.svg" alt="Laptop check showing Speed Checked, Battery Checked, and Your Files Safe alongside upfront quote and warranty badges" width="600" height="520" fetchpriority="high">
       </div>
     </div>
 
@@ -560,18 +561,6 @@
   </div>
 </section>
 
-<!-- STANDARDS -->
-<section class="tint why-section">
-  <div class="wrap">
-    <div class="why-grid">
-      <div class="why reveal"><div class="wi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Same-day visits</h3><p>Most calls get a technician the same day, evenings and weekends included.</p></div>
-      <div class="why reveal"><div class="wi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><h3>Price before work</h3><p>We diagnose first and quote before we start. Zero surprise bills.</p></div>
-      <div class="why reveal"><div class="wi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Genuine parts</h3><p>Spares from trusted brands, each backed by its manufacturer warranty.</p></div>
-      <div class="why reveal"><div class="wi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div><h3>Accountable local shop</h3><p>An established Ameerpet shop you can visit and call directly — not an anonymous call centre.</p></div>
-    </div>
-  </div>
-</section>
-
 <!-- ABOUT -->
 <section class="about ghost-wrap" id="about">
   <span class="ghost-say top-right" aria-hidden="true">Neighbours you can call back.</span>
@@ -611,10 +600,10 @@
         <p>Dispatched daily from beside Gurudwara, Ameerpet — same-day doorstep laptop, PC, Wi-Fi, CCTV, and office AMC visits across West, Central, and East Hyderabad.</p>
       </div>
       <div class="area-chips">
-        <span>Ameerpet</span><span>SR Nagar</span><span>Begumpet</span><span>Panjagutta</span>
-        <span>Somajiguda</span><span>Banjara Hills</span><span>Jubilee Hills</span><span>Madhapur</span>
-        <span>Hitech City</span><span>Kondapur</span><span>Gachibowli</span><span>Kukatpally</span>
-        <span>Miyapur</span><span>Secunderabad</span>
+        <a href="/laptop-repair-ameerpet">Ameerpet</a><span>SR Nagar</span><span>Begumpet</span><span>Panjagutta</span>
+        <span>Somajiguda</span><span>Banjara Hills</span><span>Jubilee Hills</span><a href="/laptop-repair-madhapur-gachibowli">Madhapur</a>
+        <a href="/laptop-repair-madhapur-gachibowli">Hitech City</a><span>Kondapur</span><a href="/laptop-repair-madhapur-gachibowli">Gachibowli</a><a href="/laptop-repair-kukatpally">Kukatpally</a>
+        <a href="/laptop-repair-kukatpally">Miyapur</a><span>Secunderabad</span>
       </div>
     </div>
   </div>
@@ -664,6 +653,7 @@
     <div class="reveal">
       <span class="label">Contact</span>
       <h2>Book a doorstep visit</h2>
+      <div class="open-pill" id="open-status">Open daily · 9:00 AM – 9:00 PM IST</div>
       <p class="comfort-line">Tell us what stopped working — we'll handle the rest calmly.</p>
       <p class="sub">Just call us and we'll fix it right at your doorstep. Open 7 days a week, 9:00 AM – 9:00 PM.</p>
       <div class="contact-cards">
@@ -708,11 +698,14 @@
             <select id="f-when" name="when"><option>Today</option><option>Tomorrow morning</option><option>Tomorrow evening</option><option>This weekend</option></select></div>
         </div>
         <div class="field"><label for="f-msg">Describe the problem in your own words</label><textarea id="f-msg" name="message" placeholder="e.g. Laptop runs very slowly or won't turn on after a power cut"></textarea></div>
-        <button class="btn btn-primary" type="submit">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>
-          Send booking on WhatsApp</button>
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>
+            Send booking on WhatsApp</button>
+          <button class="btn btn-secondary" type="button" id="email-booking-btn">Send via Email instead</button>
+        </div>
         <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
-        <p class="form-note">Prefer to talk? Call <a href="tel:+919966332698">99663 32698</a></p>
+        <p class="form-note">No WhatsApp? Use Email above or call <a href="tel:+919966332698">99663 32698</a></p>
       </form>
     </div>
   </div>
@@ -730,9 +723,19 @@
         <p class="footer-about">Doorstep laptop and desktop repair, rentals and office care in Hyderabad since 2010.</p>
         <p class="footer-hours">Open daily · 9:00 AM – 9:00 PM</p>
       </div>
-      <div><h4>Services</h4><ul><li><a href="/repairs">Repairs &amp; Speed Upgrades</a></li><li><a href="/networking">Home Wi-Fi &amp; Security</a></li><li><a href="/business-it">Office &amp; Business IT</a></li><li><a href="/sales-care">Buying, Selling &amp; Care</a></li><li><a href="/rentals">Rentals &amp; Events</a></li></ul></div>
-      <div><h4>Company</h4><ul><li><a href="/services">All services</a></li><li><a href="/brochure">Business &amp; AMC brochure</a></li><li><a href="/guides">Helpful PC guides</a></li><li><a href="/#about">About us</a></li><li><a href="/#faq">FAQ</a></li></ul></div>
+      <div><h4>Services</h4><ul><li><a href="/repairs">Repairs &amp; Speed Upgrades</a></li><li><a href="/data-recovery">Data Recovery</a></li><li><a href="/networking">Home Wi-Fi &amp; Security</a></li><li><a href="/business-it">Office &amp; Business IT</a></li><li><a href="/training-rentals">Training &amp; Event Rentals</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="/services">All services</a></li><li><a href="/rentals">Laptop &amp; PC rentals</a></li><li><a href="/sales-care">Buying, Selling &amp; Care</a></li><li><a href="/guides">Helpful PC guides</a></li><li><a href="/brochure">Business &amp; AMC brochure</a></li><li><a href="/#faq">FAQ</a></li></ul></div>
       <div><h4>Contact</h4><ul><li><a href="tel:+919966332698">+91 99663 32698</a></li><li><a href="tel:+918985555083">+91 89855 55083</a></li><li><a href="mailto:rpcomputers@ymail.com">rpcomputers@ymail.com</a></li><li>B2, KVR Enclave, Ameerpet 500016</li></ul></div>
+    </div>
+    <div class="footer-clusters" aria-label="Brand and Hyderabad area guides">
+      <strong>Brands:</strong>
+      <a href="/hp-laptop-repair">HP Repair</a>
+      <a href="/dell-laptop-repair">Dell Repair</a>
+      <a href="/lenovo-laptop-repair">Lenovo Repair</a>
+      <strong>Local Hubs:</strong>
+      <a href="/laptop-repair-ameerpet">Ameerpet</a>
+      <a href="/laptop-repair-kukatpally">Kukatpally &amp; Miyapur</a>
+      <a href="/laptop-repair-madhapur-gachibowli">Madhapur &amp; Gachibowli</a>
     </div>
     <div class="footer-bottom"><span>© <span id="year">2026</span> RP Computers. All rights reserved.</span><span>Sales · Service · Rentals · AMC · GST Invoiced</span></div>
   </div>

@@ -4,6 +4,46 @@
   var y = document.getElementById("year");
   if (y) y.textContent = new Date().getFullYear();
 
+  function trackEvent(name, params) {
+    if (typeof window.gtag === "function") {
+      window.gtag("event", name, params || {});
+    }
+  }
+
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest && ev.target.closest("a[href]");
+    if (!a) return;
+    var href = a.getAttribute("href") || "";
+    if (href.indexOf("tel:") === 0) {
+      trackEvent("call_click", { phone: href.slice(4) });
+    } else if (href.indexOf("https://wa.me/") === 0) {
+      trackEvent("whatsapp_click", { location: a.classList.contains("fab") ? "floating_dock" : "cta_link" });
+    }
+  });
+
+  // Live IST opening hours status (Mon-Sun 9:00 AM - 9:00 PM IST)
+  var openStatus = document.getElementById("open-status");
+  if (openStatus) {
+    try {
+      var parts = new Intl.DateTimeFormat("en-IN", {
+        timeZone: "Asia/Kolkata",
+        hour: "numeric",
+        hour12: false
+      }).formatToParts(new Date());
+      var hrPart = parts.find(function (p) { return p.type === "hour"; });
+      var hr = hrPart ? parseInt(hrPart.value, 10) : -1;
+      if (hr >= 9 && hr < 21) {
+        openStatus.textContent = "Open now · Same-day visits until 9:00 PM IST";
+        openStatus.classList.remove("is-closed");
+      } else if (hr >= 0) {
+        openStatus.textContent = "Reopens at 9:00 AM daily · Book anytime online";
+        openStatus.classList.add("is-closed");
+      }
+    } catch (e) {
+      openStatus.textContent = "Open daily · 9:00 AM – 9:00 PM IST";
+    }
+  }
+
   var header = document.querySelector(".site-header");
   var onScroll = function () {
     if (header) header.classList.toggle("scrolled", window.scrollY > 8);
@@ -245,16 +285,37 @@
     btn.addEventListener("click", function () { window.print(); });
   });
 
-  // Booking form -> WhatsApp with validation and fallback link
+  // Booking form -> WhatsApp or direct Email with validation
   if (form) {
     var clearPrefill = document.getElementById("clear-prefill");
     var phoneInput = document.getElementById("f-phone");
     var phoneError = document.getElementById("phone-error");
     var statusBox = document.getElementById("form-status");
+    var emailBtn = document.getElementById("email-booking-btn");
 
-    var params = new URLSearchParams(window.location.search);
-    var wanted = params.get("service");
-    if (wanted) applyServiceSelection(wanted);
+    function readWantedService() {
+      var hash = window.location.hash || "";
+      if (hash.indexOf("#service=") === 0) {
+        return decodeURIComponent(hash.slice(9).replace(/\+/g, " "));
+      }
+      var params = new URLSearchParams(window.location.search);
+      return params.get("service");
+    }
+
+    function applyHashService(shouldScroll) {
+      var wanted = readWantedService();
+      if (!wanted) return;
+      applyServiceSelection(wanted);
+      if (shouldScroll) {
+        var contact = document.getElementById("contact");
+        if (contact) contact.scrollIntoView({ behavior: "smooth" });
+      }
+    }
+
+    applyHashService(window.location.hash.indexOf("#service=") === 0);
+    window.addEventListener("hashchange", function () {
+      applyHashService(window.location.hash.indexOf("#service=") === 0);
+    });
 
     if (clearPrefill) {
       clearPrefill.addEventListener("click", function () {
@@ -290,6 +351,23 @@
       });
     }
 
+    function collectBookingLines() {
+      var d = new FormData(form);
+      var svc = (d.get("service") || "").toString().trim();
+      var lines = [
+        "Hi RP Computers, I'd like to book a visit.",
+        "",
+        "Service: " + svc,
+        "Name: " + (d.get("name") || "").toString().trim(),
+        "Phone: " + (d.get("phone") || "").toString().trim(),
+        "Area: " + (d.get("area") || "").toString().trim(),
+        "When: " + (d.get("when") || "").toString().trim()
+      ];
+      var details = (d.get("message") || "").toString().trim();
+      if (details) lines.push("Details: " + details);
+      return { svc: svc, text: lines.join("\n") };
+    }
+
     form.addEventListener("submit", function (ev) {
       ev.preventDefault();
       if (!form.reportValidity()) return;
@@ -298,25 +376,14 @@
         return;
       }
 
-      var d = new FormData(form);
-      var lines = [
-        "Hi RP Computers, I'd like to book a visit.",
-        "",
-        "Service: " + (d.get("service") || "").toString().trim(),
-        "Name: " + (d.get("name") || "").toString().trim(),
-        "Phone: " + (d.get("phone") || "").toString().trim(),
-        "Area: " + (d.get("area") || "").toString().trim(),
-        "When: " + (d.get("when") || "").toString().trim()
-      ];
-      var details = (d.get("message") || "").toString().trim();
-      if (details) lines.push("Details: " + details);
-
-      var waUrl = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(lines.join("\n"));
+      var data = collectBookingLines();
+      trackEvent("booking_whatsapp_submit", { service: data.svc });
+      var waUrl = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(data.text);
       var win = window.open(waUrl, "_blank", "noopener");
 
       if (statusBox) {
         statusBox.textContent = "";
-        var lead = document.createTextNode("Your booking summary is ready. ");
+        var lead = document.createTextNode("Your WhatsApp request is ready. ");
         var link = document.createElement("a");
         link.href = waUrl;
         link.target = "_blank";
@@ -329,5 +396,33 @@
         statusBox.hidden = false;
       }
     });
+
+    if (emailBtn) {
+      emailBtn.addEventListener("click", function () {
+        if (!form.reportValidity()) return;
+        if (!validatePhone()) {
+          phoneInput.focus();
+          return;
+        }
+        var data = collectBookingLines();
+        trackEvent("booking_email_submit", { service: data.svc });
+        var mailtoUrl = "mailto:rpcomputers@ymail.com?subject=" +
+          encodeURIComponent("Visit Booking: " + data.svc + " — RP Computers") +
+          "&body=" + encodeURIComponent(data.text);
+        window.location.href = mailtoUrl;
+        if (statusBox) {
+          statusBox.textContent = "";
+          var lead = document.createTextNode("Your email draft is ready in your mail app, or ");
+          var link = document.createElement("a");
+          link.href = mailtoUrl;
+          link.textContent = "click here to retry";
+          var tail = document.createTextNode(" or call 99663 32698 directly.");
+          statusBox.appendChild(lead);
+          statusBox.appendChild(link);
+          statusBox.appendChild(tail);
+          statusBox.hidden = false;
+        }
+      });
+    }
   }
 })();
