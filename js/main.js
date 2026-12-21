@@ -1,5 +1,5 @@
 (function () {
-  var WHATSAPP = "919966332698";
+  var WHATSAPP = "919652444208";
 
   var y = document.getElementById("year");
   if (y) y.textContent = new Date().getFullYear();
@@ -389,7 +389,7 @@
         link.target = "_blank";
         link.rel = "noopener";
         link.textContent = win ? "Open WhatsApp again" : "Tap here to open WhatsApp";
-        var tail = document.createTextNode(" or call us on 99663 32698.");
+        var tail = document.createTextNode(" or call us on 96524 44208.");
         statusBox.appendChild(lead);
         statusBox.appendChild(link);
         statusBox.appendChild(tail);
@@ -416,7 +416,7 @@
           var link = document.createElement("a");
           link.href = mailtoUrl;
           link.textContent = "click here to retry";
-          var tail = document.createTextNode(" or call 99663 32698 directly.");
+          var tail = document.createTextNode(" or call 96524 44208 directly.");
           statusBox.appendChild(lead);
           statusBox.appendChild(link);
           statusBox.appendChild(tail);

@@ -32,7 +32,7 @@ Every "Book this" button links to `index.html?service=...#contact`, which pre-fi
 
 ## Before you go live
 
-- Confirm the phone numbers. WhatsApp uses **9966332698** (`WHATSAPP` in `js/main.js` and `wa.me` links).
+- Confirm the phone numbers. WhatsApp uses **9652444208** (`WHATSAPP` in `js/main.js` and `wa.me` links).
 - Confirm opening hours (**9:00 AM – 9:00 PM daily**) and accepted payment modes (**UPI, Cards, NEFT/IMPS, Cash**).
 - Add real storefront/team photos in `#about` (`index.html`) and verified customer review quotes + your Google Business Profile URL in `#contact`.
 - Remove any service you don't actually offer yet (`<article class="svc">`).
